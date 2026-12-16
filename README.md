@@ -22,6 +22,3 @@ If you add lines to the .txt file the SoundMaker.exe will only create the new wa
 
 To start over delete the SOUNDS folder from the SDCARD folder and re-run all the SoundMaker.exe 
 and have it recreate each sound folder.  
-
-[Most Recent Version](https://github.com/rhmaddox/EdgeTX-Voices/archive/refs/tags/v3.0.zip)
-  
