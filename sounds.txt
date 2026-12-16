@@ -1,0 +1,167 @@
+v14,v14.wav
+acro mode,mdacro.wav
+active,active.wav
+aileron,ail.wav
+angle mode,mdang.wav
+attitude mode,mdatti.wav
+auto level trim,nvatr.wav
+auto tune,nvatu.wav
+bad,bad.wav
+blackbox on,bklbxon.wav
+blackbox off,bklbxof.wav
+bank one,bnk1.wav
+bank two,bnk2.wav
+bank three,bnk3.wav
+bank four,bnk4.wav
+battery critical,batcrt.wav
+battery low,batlow.wav
+buzzer off,buzoff.wav
+buzzer on,buzon.wav
+crow off,crowof.wav
+crow on,crowon.wav
+deactivate,deact.wav
+differential thrust,difthr.wav
+disable,disabl.wav
+eight,0008.wav
+elevator,elv.wav
+enable,enable.wav
+expo one,expo1.wav
+expo two,expo2.wav
+expo three,expo3.wav
+expo four,expo4.wav
+expo five,expo5.wav
+fail safe active,fsact.wav
+five,0005.wav
+flap full,flapfl.wav
+flap half,flaphf.wav
+flap up,flapup.wav
+fly by wire a,fbwa.wav
+fly by wire b,fbwb.wav
+flight mode normal,fmnrml.wav
+flight mode five,fm5.wav
+flight mode four,fm4.wav
+flight mode one,fm1.wav
+flight mode three,fm3.wav
+flight mode two,fm2.wav
+four,0004.wav
+gear down,geardn.wav
+gear up,gearup.wav
+good,good.wav
+horizon mode,mdhrzn.wav
+idol up one,idlu1.wav
+idol up two,idlu2.wav
+idol up three,idlu3.wav
+light on,lghton.wav
+lights off,lghtof.wav
+manual mode,mdmnl.wav
+mixer profile 1,mxprf1.wav
+mixer profile 2,mxprf2.wav
+model armed,mlarm.wav
+model disarmed,mldarm.wav
+motor 1,motor1.wav
+motor 2,motor2.wav
+navv altitude hold,nvalh.wav
+navv cruise,nvcru.wav
+navv gps,nvgps.wav
+navv gyro mode,nvgyro.wav
+navv heading hold,nvhdhl.wav
+navv home reset,nchmrs.wav
+navv land,nvland.wav
+navv launch mode,nvlchm.wav
+navv loiter,nvltr.wav
+navv mode off,nvmdof.wav
+navv position hold,nvphld.wav
+navv return to home,nvrth.wav
+navv home reset,nvhmrs.wav
+navv return to home stop,nvrths.wav
+navv waypoint,nvwpt.wav
+nine,0009.wav
+normal mode,mdnrml.wav
+off,off.wav
+on,on.wav
+one,0001.wav
+o s d off,osdoff.wav
+o s d layout 1,osdlo1.wav
+o s d layout 2,osdlo2.wav
+o s d layout 3,osdlo3.wav
+pit mode,pitmod.wav
+q acro,qacro.wav
+q auto tune,qatu.wav
+q stabilize,qstbl.wav
+q loiter,qltr.wav
+q land,qland.wav
+q return to launch,qrtl.wav
+rescue mode on,rscmon.wav
+rescue mode off,rscmof.wav
+rate hi,rathi.wav
+rate low,ratlow.wav
+rate medium,ratmed.wav
+rate profile 1,ratep1.wav
+rate profile 2,ratep2.wav
+rate profile 3,ratep3.wav
+rf signal critical,sigcrt.wav
+rf signal low,siglow.wav
+rudder,rud.wav
+safe on,mdsfon.wav
+safe off,mdsfof.wav
+servo auto trim,srattrm.wav
+seven,0007.wav
+six,0006.wav
+spoiler down,splrdn.wav
+spoiler up,splrup.wav
+stabilize mode,mdstbl.wav
+start,start.wav
+stop,stop.wav
+switch A,swsa.wav
+switch B,swsb.wav
+switch C,swsc.wav
+switch D,swsd.wav
+switch E,swse.wav
+switch F,swsf.wav
+switch G,swsg.wav
+switch 6 position 1 navv mode off - 2 launch mode - 3 altitude hold - 4 cruise - 5 loiter - 6 r t l,sw6pos0.wav
+switch 6 position 1,sw6pos1.wav
+switch 6 position 2,sw6pos2.wav
+switch 6 position 3,sw6pos3.wav
+switch 6 position 4,sw6pos4.wav
+switch 6 position 5,sw6pos5.wav
+switch 6 position 6,sw6pos6.wav
+tail set take off,talstof.wav
+tail set transition,talstrn.wav
+tail set level flight,talslvl.wav
+ten,0010.wav
+throttle,thr.wav
+throttle active,thract.wav
+throttle cut,thrcut.wav
+throttle forward,thfwd.wav
+throttle reverse,threv.wav
+three,0003.wav
+timer one reset,timrs1.wav
+timer two reset,timrs2.wav
+timer three reset,timrs3.wav
+trainer on,trnon.wav
+trainer off,trnoff.wav
+trainer ailerons,trnail.wav
+trainer throttle,trnthu.wav
+trainer elevator,trnele.wav
+trainer rudder,trnrud.wav
+trainer full control,trnful.wav
+transition hover,transhv.wav
+transition level flight,translf.wav
+transition takeoff,transto.wav
+turtle mode off,turtof.wav
+turtle mode on,turton.wav
+two,0002.wav
+vtx 25 watts,vtx25.wav
+vtx full power,vtxflp.wav
+vtx on,vtxon.wav
+vtx off,vtxoff.wav
+vertical mode plane,mdvrtpl.wav
+vertical mode quad,mdvrtqd.wav
+virio on,vrion.wav
+virio off,vrioff.wav
+vtx,vtx.wav
+warning,warnng.wav
+wheel brakes off,whlbrf.wav
+wheel brakes on,whlbro.wav
+zero,0000.wav

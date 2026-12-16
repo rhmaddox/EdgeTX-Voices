@@ -1,0 +1,37 @@
+acro mode,acromd.wav
+active,active.wav
+angle mode,anglmd.wav
+auto level trim,autolm.wav
+auto tune,autotn.wav
+battery critical,batcrt.wav
+battery low,batlow.wav
+battery,battry.wav
+beeper,beeper.wav
+danger,danger.wav
+throttle active,engarm.wav
+throttle cut,engdrm.wav
+fail safe off,fsoff.wav
+fail safe on,fson.wav
+good,good.wav
+gps,gps.wav
+head free active,hfact.wav
+head free off,hfoff.wav
+horizon mode,hrznmd.wav
+lost,lost.wav
+manual mode,manmd.wav
+navv altitude hold,althld.wav
+navv cruse mode,cruzmd.wav
+navv heading hold,hedhld.wav
+navv heading hold active,hedhlda.wav
+navv home reset,homrst.wav
+navv return to home,rtl.wav
+navv position hold,poshld.wav
+navv waypoint,waypt.wav
+normal,normal.wav
+off,off.wav
+on,on.wav
+ready to fly,ready.wav
+soaring,soarng.wav
+too high,toohgh.wav
+warning,warnng.wav
+

@@ -1,0 +1,213 @@
+v12,v12.wav
+zero,0000.wav
+one,0001.wav
+two,0002.wav
+three,0003.wav
+four,0004.wav
+five,0005.wav
+six,0006.wav
+seven,0007.wav
+eight,0008.wav
+nine,0009.wav
+ten,0010.wav
+eleven,0011.wav
+twelve,0012.wav
+thirteen,0013.wav
+fourteen,0014.wav
+fifteen,0015.wav
+sixteen,0016.wav
+seventeen,0017.wav
+eighteen,0018.wav
+nineteen,0019.wav
+twenty,0020.wav
+twenty one,0021.wav
+twenty two,0022.wav
+twenty three,0023.wav
+twenty four,0024.wav
+twenty five,0025.wav
+twenty six,0026.wav
+twenty seven,0027.wav
+twenty eight,0028.wav
+twenty nine,0029.wav
+thirty,0030.wav
+thirty one,0031.wav
+thirty two,0032.wav
+thirty three,0033.wav
+thirty four,0034.wav
+thirty five,0035.wav
+thirty six,0036.wav
+thirty seven,0037.wav
+thirty eight,0038.wav
+thirty nine,0039.wav
+fourty,0040.wav
+forty one,0041.wav
+forty two,0042.wav
+forty three,0043.wav
+forty four,0044.wav
+forty five,0045.wav
+forty six,0046.wav
+forty seven,0047.wav
+forty eight,0048.wav
+forty nine,0049.wav
+fifty,0050.wav
+fifty one,0051.wav
+fifty two,0052.wav
+fifty three,0053.wav
+fifty four,0054.wav
+fifty five,0055.wav
+fifty six,0056.wav
+fifty seven,0057.wav
+fifty eight,0058.wav
+fifty none,0059.wav
+sixty,0060.wav
+sixty one,0061.wav
+sixty two,0062.wav
+sixty three,0063.wav
+sixty four,0064.wav
+sixty five,0065.wav
+sixty six,0066.wav
+sixty seven,0067.wav
+sixty eight,0068.wav
+sixty nine,0069.wav
+seventy,0070.wav
+seventy one,0071.wav
+seventy two,0072.wav
+seventy three,0073.wav
+seventy four,0074.wav
+seventy five,0075.wav
+seventy six,0076.wav
+seventy seven,0077.wav
+seventy eight,0078.wav
+seventy nine,0079.wav
+eighty,0080.wav
+eighty one,0081.wav
+eighty two,0082.wav
+eighty three,0083.wav
+eighty four,0084.wav
+eighty five,0085.wav
+eighty six,0086.wav
+eighty seven,0087.wav
+eighty eight,0088.wav
+eighty nine,0089.wav
+ninety,0090.wav
+ninety one,0091.wav
+ninety two,0092.wav
+ninety three,0093.wav
+ninety four,0094.wav
+ninety five,0095.wav
+ninety six,0096.wav
+ninety seven,0097.wav
+ninety eight,0098.wav
+ninety nine,0099.wav
+one hundred,0100.wav
+two hundred,0101.wav
+three hundred,0102.wav
+four hundred,0103.wav
+five hundred,0104.wav
+six  hundred,0105.wav
+seven hundred,0106.wav
+eight hundred,0107.wav
+nine hundred,0108.wav
+thousand,0109.wav
+and,0110.wav
+minus,0111.wav
+point,0112.wav
+point zero,0167.wav
+point one,0168.wav
+point two,0169.wav
+point three,0170.wav
+point four,0171.wav
+point five,0172.wav
+point six,0173.wav
+point seven,0174.wav
+point eight,0175.wav
+point nine,0176.wav
+amp,amp0.wav
+amps,amp1.wav
+digress celsius,celsius0.wav
+digresses,celsius1.wav
+d b,db0.wav
+d b,db1.wav
+d b m,dbm0.wav
+d b m,dbm1.wav
+degree,degree0.wav
+degrees,degree1.wav
+bad eeprom,eebad.wav
+degrees fahrenheit,fahr0.wav
+depresses fahrenheit,fahr1.wav
+foot,foot0.wav
+feet,foot1.wav
+fluid ounce,founce0.wav
+fluid ounces,founce1.wav
+foot per second,fps0.wav
+feet per second,fps1.wav
+g,g0.wav
+g,g1.wav
+hello,hello-org.wav
+hertz,hertz0.wav
+hertz,hertz1.wav
+hour,hour0.wav
+hours,hour1.wav
+inactivity alarm,inactiv.wav
+kilometer,km0.wav
+kilometers,km1.wav
+knot,knot0.wav
+knots,knot1.wav
+kilometer per hour,kph0.wav
+kilometers per hour,kph1.wav
+transmitter battery low,lowbatt.wav
+milliamp,mamp0.wav
+milliamps,mamp1.wav
+milliamp hour,mamph0.wav
+milliamp hours,mamph1.wav
+maximum trim reached,maxtrim.wav
+meter,meter0.wav
+meters,meter1.wav
+trim center,midtrim.wav
+minimum trim reached,mintrim.wav
+minute,minute0.wav
+minutes,minute1.wav
+milliliter,ml0.wav
+milliliters,ml1.wav
+milliliter per minute,mlpm0.wav
+milliliters per minute,mlpm1.wav
+receiver still connected,modelpwr.wav
+mile per hour,mph0.wav
+miles per hour,mph1.wav
+meter per second,mps0.wav
+meters per second,mps1.wav
+millisecond,ms0.wav
+milliseconds,ms1.wav
+milliwatt,mwatt0.wav
+milliwatts,mwatt1.wav
+percent,percent0.wav
+percents,percent1.wav
+radian,rad0.wav
+radians,rad1.wav
+r p m,rpm0.wav
+r p ms,rpm1.wav
+r f signal low,rssi_org.wav
+r f signal critical,rssi_red.wav
+power over load,rxko.wav
+second,second0.wav
+seconds,second1.wav
+sensor lost,sensorko.wav
+servo overload,servoko.wav
+switch warning,swalert.wav
+radio antenna defective,swr_red.wav
+telemetry connected,telemco.wav
+telemetry lost,telemko.wav
+telemetry recovered,telemok.wav
+throttle warning,thralert.wav
+timer one elasped,timovr1.wav
+timer two elasped,timovr2.wav
+timer three elasped,timovr3.wav
+trainer connected,trainco.wav
+trainer signal lost,trainko.wav
+trainer signal recovered,trainok.wav
+micro second,us0.wav
+micro seconds,us1.wav
+volt,volt0.wav
+volts,volt1.wav
+watt,watt0.wav
+watts,watt1.wav
