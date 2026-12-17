@@ -21,3 +21,4 @@ copied to your radio's SOUNDS folder on the SDCARD.
 The SoundMaker.exe file reads the .txt files to create the voice files.  
 If you add lines to the .txt file the SoundMaker.exe will only create the new wave files.  
 
+Most recent version EdgeTX-Voices-3.0.zip (https://github.com/rhmaddox/EdgeTX-Voices/archive/refs/heads/main.zip)
