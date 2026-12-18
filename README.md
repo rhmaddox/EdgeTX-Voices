@@ -27,6 +27,8 @@ The SoundMaker.exe file reads the .txt files to create the voice files.
 
     sounds.txt will create fie sounds in SDCARD\SOUNDS\EN
     system.txt will create fie sounds in SDCARD\SOUNDS\EN\SYSTEM
+    widgets-flights.txt will create fie sounds in SDCARD\WIDGETS\FLIGHTS
+    scripts-inav.txt will create fie sounds in SDCARD\SOUNDS\EN\SCRIPTS\INAV
     
 If you add lines to the .txt file the SoundMaker.exe will only create the new wave files.  
 
